@@ -78,3 +78,30 @@ Yuk, ajak teman dan keluarga main billiard di Ombilliard Jogja.
 📲 WA 0813-1312-0813
 
 #ombilliardjogja #billiardjogja #lakenbaru #olahragabilliard #nongkrongjogja
+
+# Caption video HARD SELLING (40 detik)
+
+STOP DULU! Laken baru sudah terpasang di Ombilliard Jogja 🎱🔥
+
+✅ Meja makin mulus, main makin nyaman
+✅ Tempat luas, meja banyak
+✅ Ada kopi dan minuman segar
+
+Tunggu apa lagi? Ajak temanmu dan pesan meja sekarang!
+📲 WA 0813-1312-0813
+📍 Jl. Laksda Adisucipto No. 17, Demangan, Yogyakarta
+
+#ombilliardjogja #billiardjogja #lakenbaru #olahragabilliard #nongkrongjogja
+
+# Caption video SOFT SELLING (40 detik)
+
+Ada hari yang rasanya panjang sekali. Kadang, kita cuma butuh tempat untuk berhenti sebentar. ☕
+
+Secangkir kopi hangat, obrolan yang nggak buru-buru, dan satu meja untuk tertawa bersama.
+
+Nggak harus jago. Yang penting, bareng siapa. 🤍
+
+📍 Ombilliard Jogja, Jl. Laksda Adisucipto No. 17, Demangan
+📲 WA 0813-1312-0813
+
+#ombilliardjogja #billiardjogja #ngopijogja #nongkrongjogja #ceritajogja

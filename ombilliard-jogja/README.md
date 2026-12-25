@@ -35,3 +35,8 @@ File videonya belum disimpan di repo ini karena menampilkan wajah orang dan repo
 
 - `buat_undangan_laken.py`: hanya memakai klip dari folder Drive "Ganti Laken".
 - `gabung_audio_undangan.py`: menggabungkan dubbing dan soundtrack sinematik.
+
+## Dua video beda gaya: hard selling dan soft selling (40 detik)
+
+- `buat_undangan_dua_gaya.py hard|soft <narasi.mp3> <musik>`: klip, teks, dan naskah berbeda untuk tiap gaya, lengkap dengan audionya.
+- Font Anton dan Playfair Display (lisensi OFL, dari paket `@fontsource`) disimpan di `bahan/font/`.
