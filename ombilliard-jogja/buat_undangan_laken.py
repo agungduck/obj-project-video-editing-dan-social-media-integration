@@ -20,19 +20,18 @@ def text(rows):   # (teks, y, ukuran, tebal, warna)
     sh=im.filter(ImageFilter.GaussianBlur(9)); d=ImageDraw.Draw(sh)
     for s,y,z,w,c in rows: d.text((W/2,y),s,font=font(z,w),fill=c,anchor='mm',stroke_width=2,stroke_fill=(0,0,0,150))
     return sh
-sub=lambda a,b:text([(a,1370,64,'SemiBold',WHITE),(b,1458,74,'ExtraBold',GOLD)])
+sub=lambda a,b,z=74:text([(a,1370,64,'SemiBold',WHITE),(b,1458,z,'ExtraBold',GOLD)])
 # klip per adegan, teks, jeda teks (detik)
-S=[([('4752',.6,4.2)],sub('Ada yang baru','di Ombilliard Jogja'),1.0),
-   ([('4753',0,3.6)],sub('Meja kami berganti','laken baru'),.3),
+S=[([('4752',.6,4.6)],sub('Ada yang baru nih','di Ombilliard Jogja'),1.0),
+   ([('4753',0,3.6)],sub('Meja kami, kini berganti','laken baru'),.3),
    ([('4751',.5,2.6),('4757',3,1.8)],sub('Dibongkar','dengan hati-hati'),.6),
-   ([('4735',4.2,2.4),('4759',14,2.0)],sub('Dipasang dengan tangan','penuh ketelitian'),.4),
-   ([('4743',0,1.6),('4755',2,2.0)],sub('Ditarik kencang','sampai rata'),.4),
-   ([('4747',1,2.4),('4746',8.2,2.2)],sub('Diperiksa lagi, supaya','mainmu makin nyaman'),.4),
+   ([('4735',4.2,2.4),('4759',14,1.5),('4755',2,2.2)],sub('Dipasang dengan tangan,','penuh ketelitian'),.4),
+   ([('4747',1,2.8),('4746',8.2,2.3)],sub('Lalu diperiksa lagi,','supaya mainmu makin nyaman',62),.4),
    ([('4738',3.2,4.4,1.4)],sub('Sekarang, giliran kamu','yang mencobanya'),.5),
-   ([('4770',.2,3.2)],sub('Ajak teman,','ajak keluarga'),.5)]
-END=7.6
+   ([('4770',.2,3.7)],sub('Jadi ayo ajak teman,','ajak keluarga'),.3)]
+END=8.1
 def card():
-    im=text([('OMBILLIARD',650,128,'Black',WHITE),('JOGJA',790,128,'Black',GOLD),('Laken baru, main makin nyaman',930,56,'SemiBold',WHITE),
+    im=text([('OMBILLIARD',650,128,'Black',WHITE),('JOGJA',790,128,'Black',GOLD),('Kami tunggu ya, kehadirannya!',930,56,'SemiBold',WHITE),
       ('Jl. Laksda Adisucipto No. 17',1265,54,'Bold',WHITE),('Demangan, Yogyakarta',1340,54,'Bold',WHITE),('@ombilliard.jogja',1440,50,'SemiBold',GOLD)])
     d=ImageDraw.Draw(im); d.rounded_rectangle((130,1040,950,1170),65,fill=GOLD)
     d.text((W/2,1105),'WA 0813-1312-0813',font=font(62,'ExtraBold'),fill=(15,20,35,255),anchor='mm'); return im
