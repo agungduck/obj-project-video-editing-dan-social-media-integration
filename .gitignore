@@ -1,0 +1,4 @@
+# Rekaman mentah disimpan di Google Drive, bukan di repo publik ini
+ombilliard-jogja/bahan/
+.env*
+__pycache__/
