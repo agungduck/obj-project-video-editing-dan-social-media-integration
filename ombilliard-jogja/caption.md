@@ -33,3 +33,37 @@ Yuk main billiard di Ombilliard Jogja. Tempatnya nyaman, suasananya ramah keluar
 
 📍 Jl. Laksda Adisucipto No. 17, Demangan, Gondokusuman, Yogyakarta
 📲 Info dan pemesanan: WA 0813-1312-0813
+
+# Caption video ganti laken (40 detik)
+
+## Instagram
+
+Meja billiard kami ganti laken baru! 🎱✨
+
+Dibongkar, dibungkus kain baru, ditarik kencang, lalu dicek kerataannya pakai waterpass. Semua dikerjakan teliti supaya main kamu makin nyaman.
+
+📍 Jl. Laksda Adisucipto No. 17, Demangan, Yogyakarta
+📲 WA 0813-1312-0813
+
+Mau coba bareng siapa? Tag teman atau keluargamu 👇
+
+#ombilliardjogja #billiardjogja #gantilaken #olahragabilliard #nongkrongjogja
+
+## TikTok
+
+Begini proses ganti laken meja billiard 🎱 Bagian mana yang paling bikin kamu puas nontonnya? 📍 Ombilliard Jogja, Jl. Laksda Adisucipto No. 17 #gantilaken #billiardjogja #olahragabilliard #prosesnya
+
+## Threads
+
+Baru tahu kalau ganti laken meja billiard itu mejanya dibongkar dulu? 🎱
+
+Setelah kainnya dipasang, kerataannya dicek lagi pakai waterpass. Ini proses di Ombilliard Jogja.
+
+## Facebook
+
+Meja billiard di Ombilliard Jogja ganti laken baru!
+
+Teknisi kami membongkar meja, memasang kain baru, menariknya sampai kencang, lalu mengecek kerataannya. Semua supaya Anda, teman, dan keluarga bisa main dengan nyaman.
+
+📍 Jl. Laksda Adisucipto No. 17, Demangan, Gondokusuman, Yogyakarta
+📲 Info dan pemesanan: WA 0813-1312-0813
