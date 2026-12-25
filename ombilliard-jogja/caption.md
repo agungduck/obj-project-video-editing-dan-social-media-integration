@@ -105,3 +105,16 @@ Nggak harus jago. Yang penting, bareng siapa. 🤍
 📲 WA 0813-1312-0813
 
 #ombilliardjogja #billiardjogja #ngopijogja #nongkrongjogja #ceritajogja
+
+# Caption video "Laken new" (dubbing + teks)
+
+Saatnya ganti laken! 🎱
+
+Dikencangkan satu per satu, dirapikan setiap sisinya, supaya mejanya rata dan mainmu makin nyaman.
+
+Selamat liburan! Kami tunggu di Ombilliard Jogja, ya. 💙
+
+📍 Jl. Laksda Adisucipto No. 17, Demangan, Yogyakarta
+📲 WA 0813-1312-0813
+
+#ombilliardjogja #billiardjogja #lakenbaru #liburandijogja #nongkrongjogja

@@ -44,3 +44,4 @@ File videonya belum disimpan di repo ini karena menampilkan wajah orang dan repo
 ## Menambah dubbing ke video jadi
 
 - `tambah_dubbing.py`: menambah narasi, musik asli dipertahankan dengan volume lebih kecil.
+- `teks_dubbing.py`: memasang teks yang mengikuti dubbing video "Laken new" (font Montserrat, OFL, di `bahan/font/`).
