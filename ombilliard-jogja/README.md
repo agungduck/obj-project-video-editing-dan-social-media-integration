@@ -23,3 +23,10 @@ Rekaman mentah tidak ada di repo ini. Unduh dari Google Drive ke folder `bahan/`
 | `logo.png` | `Logo Ombilliard.png` |
 
 Lalu jalankan `python3 buat_video.py`.
+
+## Video ganti laken (40 detik)
+
+- `buat_video_laken.py`: membuat video dari klip di `bahan/`. Klip `4733` sampai `4757`, `4759`, dan `4768` berasal dari folder Drive "Ganti Laken" (`IMG_<nomor>.MOV`); `4616.mov` dari `IMG_4616.MOV`; `e4c.mov` dan `logo.png` seperti di atas.
+- `gabung_audio_laken.py`: menggabungkan narasi dan musik ke video.
+
+File videonya belum disimpan di repo ini karena menampilkan wajah orang dan repo ini publik.
