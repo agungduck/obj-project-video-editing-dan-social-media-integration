@@ -105,3 +105,16 @@ Nggak harus jago. Yang penting, bareng siapa. 🤍
 📲 WA 0813-1312-0813
 
 #ombilliardjogja #billiardjogja #ngopijogja #nongkrongjogja #ceritajogja
+
+# Caption carousel feed (4 slide, `hasil/feed/`)
+
+Nongkrong di Jogja, tapi kali ini sambil main billiard 🎱
+
+Baru pertama pegang stik? Boleh. Sudah jago? Ajak temanmu latihan bareng. Capek main, tinggal pesan kopi ☕
+
+📍 Jl. Laksda Adisucipto No. 17, Demangan, Yogyakarta
+📲 WA 0813-1312-0813
+
+Mau main bareng siapa minggu ini? Tag orangnya 👇
+
+#ombilliardjogja #billiardjogja #olahragabilliard #nongkrongjogja #ngopijogja

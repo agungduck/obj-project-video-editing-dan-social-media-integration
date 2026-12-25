@@ -40,3 +40,8 @@ File videonya belum disimpan di repo ini karena menampilkan wajah orang dan repo
 
 - `buat_undangan_dua_gaya.py hard|soft <narasi.mp3> <musik>`: klip, teks, dan naskah berbeda untuk tiap gaya, lengkap dengan audionya.
 - Font Anton dan Playfair Display (lisensi OFL, dari paket `@fontsource`) disimpan di `bahan/font/`.
+
+## Carousel feed Instagram (4 slide, 1080x1350)
+
+- `hasil/feed/1.jpg` sampai `4.jpg`: slide siap unggah; caption-nya di `caption.md`
+- `buat_feed.py`: membuat slide dari `hasil/ombilliard-promo-tanpa-teks.mp4`
