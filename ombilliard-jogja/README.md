@@ -40,3 +40,7 @@ File videonya belum disimpan di repo ini karena menampilkan wajah orang dan repo
 
 - `buat_undangan_dua_gaya.py hard|soft <narasi.mp3> <musik>`: klip, teks, dan naskah berbeda untuk tiap gaya, lengkap dengan audionya.
 - Font Anton dan Playfair Display (lisensi OFL, dari paket `@fontsource`) disimpan di `bahan/font/`.
+
+## Menambah dubbing ke video jadi
+
+- `tambah_dubbing.py`: menambah narasi, musik asli dipertahankan dengan volume lebih kecil.
