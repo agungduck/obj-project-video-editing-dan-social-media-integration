@@ -67,3 +67,14 @@ Teknisi kami membongkar meja, memasang kain baru, menariknya sampai kencang, lal
 
 📍 Jl. Laksda Adisucipto No. 17, Demangan, Gondokusuman, Yogyakarta
 📲 Info dan pemesanan: WA 0813-1312-0813
+
+# Caption video undangan laken baru (40 detik)
+
+Laken baru sudah terpasang, sekarang giliran kamu yang mencobanya! 🎱
+
+Yuk, ajak teman dan keluarga main billiard di Ombilliard Jogja.
+
+📍 Jl. Laksda Adisucipto No. 17, Demangan, Yogyakarta
+📲 WA 0813-1312-0813
+
+#ombilliardjogja #billiardjogja #lakenbaru #olahragabilliard #nongkrongjogja

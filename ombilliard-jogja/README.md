@@ -30,3 +30,8 @@ Lalu jalankan `python3 buat_video.py`.
 - `gabung_audio_laken.py`: menggabungkan narasi dan musik ke video.
 
 File videonya belum disimpan di repo ini karena menampilkan wajah orang dan repo ini publik.
+
+## Video undangan laken baru (40 detik)
+
+- `buat_undangan_laken.py`: hanya memakai klip dari folder Drive "Ganti Laken".
+- `gabung_audio_undangan.py`: menggabungkan dubbing dan soundtrack sinematik.
