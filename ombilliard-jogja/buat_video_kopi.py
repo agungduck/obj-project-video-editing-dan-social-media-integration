@@ -7,12 +7,13 @@ R=os.path.dirname(os.path.abspath(__file__)); D=R+'/bahan/'; OUT=R+'/hasil/video
 nar,mus,mss,kecil=sys.argv[1:5]
 MONT,PLAY=D+'font/montserrat-800.woff',D+'font/playfair-i.woff'; PUTIH,KREM,GARIS=(255,255,255),(255,214,150),(45,25,12)
 # klip, mulai (dtk), panjang (dtk)
-SH=[('4732',0,1.5),('4706',.5,1.5),('4659',1.2,2.2),('4663',.3,1.95),('4661',1,2.45),('4666',3,1.9),('4667',.5,3.2),('4721',1.8,1.4),('4722',2.1,1.6),
+SH=[('4732',0,1.5),('4706',.5,1.5),('4659',1.2,2.2),('4663',.3,1.95),('4661',1,2.45),('4666',3,1.9),('4667',.8,3.2),('4721',1.8,1.4),('4722',2.1,1.6),
  ('4702',.5,1.95),('4704',2,1.25),('4725',.8,1.05),('4626',2.1,1.3),('4632',0,1.7),('4727',2.2,1.05)]
 T0=sum(s[2] for s in SH); assert abs(T0-26)<1e-6,T0
-SEG=[(.2,25.12,.25),(25.2,28.8,26.4)]
+# Kalimat barista (28.8 dtk ke atas) direkam terpisah lalu disambung di akhir berkas narasi.
+SEG=[(.2,11.4,.25),(29,32.2,11.5),(14.7,25.12,14.75),(25.2,28.8,26.4)]
 T=[(.3,1.42,'Sebelum','main'),(1.47,2.95,'ngopi dulu,','yuk?'),(3.1,5.65,'Di sini, kopinya','diseduh manual'),(5.7,7.05,'','pelan-pelan'),(7.2,9.65,'Airnya dituang','sedikit demi sedikit'),
- (9.7,11.45,'sampai wanginya','keluar'),(11.55,13.5,'Dicicip dulu','sama baristanya'),(13.55,14.65,'','Mantap!'),(14.75,16.1,'Lebih suka yang','creamy?'),(16.15,17.6,'Ada','kopi susu dingin'),
+ (9.7,11.45,'sampai wanginya','keluar'),(11.55,13.65,'Kata','baristanya sih...'),(13.7,14.72,'','mantap!'),(14.75,16.1,'Lebih suka yang','creamy?'),(16.15,17.6,'Ada','kopi susu dingin'),
  (17.68,19.65,'Mau yang warnanya','cantik begini?'),(19.7,20.8,'','Ada juga!'),(20.88,21.9,'Tinggal','pilih'),(21.95,23.2,'buat nemenin','main'),(23.22,25.9,'atau sekadar','nongkrong bareng'),(27.65,DUR,'Ngopinya santai,','mainnya asyik!')]
 def bayang(im,bl=14,op=1.5):
     al=im.getchannel('A').filter(ImageFilter.GaussianBlur(bl)).point(lambda v:min(230,int(v*op))); sh=Image.new('RGBA',(W,H),(0,0,0,0)); sh.putalpha(al); sh.alpha_composite(im); return sh
