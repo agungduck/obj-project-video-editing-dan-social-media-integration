@@ -49,3 +49,7 @@ File videonya belum disimpan di repo ini karena menampilkan wajah orang dan repo
 ## Crew Pick: dapur
 
 - `buat_crew_pick_dapur.py`: episode kru dapur (33 detik) dari klip "Footage Crew Pick", dengan dubbing, teks, dan musik. Font Kaushan Script (OFL) di `bahan/font/`.
+
+## Menu kopi
+
+- `buat_video_kopi.py`: video menu kopi (31 detik) dari klip "Mentahan Video", dengan dubbing, teks, dan musik.

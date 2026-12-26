@@ -37,7 +37,7 @@ with tempfile.TemporaryDirectory() as d:
         inp+=['-ss',str(s),'-t',str(L+.2),'-i',f'{D}crew/{c}.mov']; k=round(L*30)
         z=f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},zoompan=z='1.0+0.05*on/{k}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s={W}x{H}:fps=30"
         f+=f'[{i}:v]fps=30,{z},trim=end_frame={k},eq=gamma=1.12:contrast=1.08:saturation=1.16,unsharp=5:5:0.4,setsar=1,format=yuv420p,setpts=PTS-STARTPTS[c{i}];'
-    inp+=['-ss','25','-i',D+'crew/penutup.mov']; ek=round((DUR-T0)*30)
+    inp+=['-ss','25.2','-i',D+'crew/penutup.mov']; ek=round((DUR-T0)*30)
     f+=f'[{n}:v]fps=30,scale={W}:{H},tpad=stop_mode=clone:stop_duration=6,trim=end_frame={ek},setsar=1,format=yuv420p,setpts=PTS-STARTPTS[c{n}];'+''.join(f'[c{i}]' for i in range(n+1))+f'concat={n+1}:v=1:a=0[z];'
     bingkai().save(d+'/b.png'); inp+=['-loop','1','-framerate','30','-t',str(T0),'-i',d+'/b.png']; f+=f'[z][{n+1}:v]overlay=eof_action=pass[v0];'
     for i,(s,e,a,b) in enumerate(T):
