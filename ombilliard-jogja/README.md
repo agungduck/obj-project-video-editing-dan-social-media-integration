@@ -45,3 +45,7 @@ File videonya belum disimpan di repo ini karena menampilkan wajah orang dan repo
 
 - `tambah_dubbing.py`: menambah narasi, musik asli dipertahankan dengan volume lebih kecil.
 - `teks_dubbing.py`: memasang teks yang mengikuti dubbing video "Laken new" (font Montserrat, OFL, di `bahan/font/`).
+
+## Crew Pick: dapur
+
+- `buat_crew_pick_dapur.py`: episode kru dapur (33 detik) dari klip "Footage Crew Pick", dengan dubbing, teks, dan musik. Font Kaushan Script (OFL) di `bahan/font/`.

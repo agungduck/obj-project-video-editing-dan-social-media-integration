@@ -118,3 +118,16 @@ Selamat liburan! Kami tunggu di Ombilliard Jogja, ya. 💙
 📲 WA 0813-1312-0813
 
 #ombilliardjogja #billiardjogja #lakenbaru #liburandijogja #nongkrongjogja
+
+# Caption "Crew Pick: Dapur"
+
+Crew Pick kali ini: kru dapur Om Billiard Jogja! 👨‍🍳🎱
+
+Dicelup, dibalur, ditabur bumbu, semuanya langsung pakai tangan. Biar camilanmu siap nemenin main sampai puas.
+
+Kamu tim jamur enoki atau tim kentang goreng? Tulis di komentar 👇
+
+📍 Jl. Laksda Adisucipto No. 17, Demangan, Yogyakarta
+📲 WA 0813-1312-0813
+
+#ombilliardjogja #ombilliard #ombill #billiardjogja #kulinerjogja
