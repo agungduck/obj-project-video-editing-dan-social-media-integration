@@ -1,5 +1,5 @@
 # Video menu Totono (animasi): python3 buat_menu_totono.py <narasi.mp3> <musik> <mulai musik dtk> <salinan-720p.mp4>
-# Foto makanan: gambar berlatar transparan dari PDF "Buku Menu" (bahan/menu/cNNN.png, NNN = nomor gambar pdfimages).
+# Foto makanan: gambar berlatar transparan dari PDF "Buku Menu" (bahan/menu/ramen-racik.png dan cNNN.png, NNN = nomor gambar pdfimages).
 import math, os, random, subprocess, sys, tempfile
 from functools import lru_cache
 from multiprocessing import Pool
@@ -15,14 +15,14 @@ TEMA={'awal':(KREM,(226,216,196),(240,178,72),HITAM,MERAH,PUTIH),'krem':(KREM,(2
 BAB=[(0,'merah',''),(1.78,'awal',''),(6.0,'merah','Yang mau kenyang'),(12.26,'krem','Mau ngemil bareng?'),(16.98,'emas','Yang manis'),(20.32,'hijau','Minumnya'),(25.6,'biru','Mau yang segar?'),(31.28,'krem','')]
 # mulai, selesai, gambar, x, y, lebar maks, tinggi maks, arah masuk (derajat)
 def tiga(a,b,n): return [(a+.1*i,b,c,[270,810,540][i],[760,760,1060][i],470,440,[180,0,90][i]) for i,c in enumerate(n)]
-S=[(.05,1.78,'041',540,900,900,760,90)]+[(1.83,6.0,'003',540,880,470,470,90)]+[(2.2+.12*i,6.0,c,x,y,w,h,a) for i,(c,x,y,w,h,a) in enumerate([('019',210,560,330,330,200),('083',860,560,360,340,340),('143',200,1170,300,300,160),('129',880,1170,330,310,20)])]
-S+=tiga(6.03,7.44,['019','037','041'])+[(7.47,9.05,'019',540,880,800,740,0),(9.07,10.38,'037',540,880,790,740,180),(10.41,12.26,'041',540,880,900,740,90)]
+S=[(.05,1.78,'racik',540,900,900,760,90)]+[(1.83,6.0,'003',540,880,470,470,90)]+[(2.2+.12*i,6.0,c,x,y,w,h,a) for i,(c,x,y,w,h,a) in enumerate([('019',210,560,330,330,200),('083',860,560,360,340,340),('143',200,1170,300,300,160),('129',880,1170,330,310,20)])]
+S+=tiga(6.03,7.44,['019','037','racik'])+[(7.47,9.05,'019',540,880,800,740,0),(9.07,10.38,'037',540,880,790,740,180),(10.41,12.26,'racik',540,880,900,740,90)]
 S+=tiga(12.3,13.68,['069','107','083'])+[(13.71,14.65,'069',540,880,800,740,0),(14.67,15.5,'083',540,880,900,740,180),(15.53,16.98,'107',540,880,830,740,90)]
 S+=[(17.03,20.32,'089',540,880,620,640,90)]
 S+=[(20.36+.08*i,21.44,c,[290,790][i%2],[680,1090][i//2],380,390,[180,0][i%2]) for i,c in enumerate(['147','143','129','133'])]
 S+=[(21.47,22.08,'147',540,880,680,740,0),(22.1,23.04,'143',540,880,660,740,180),(23.06,24.36,'129',540,880,640,770,0),(24.38,25.6,'133',540,880,640,770,90)]
 S+=[(25.64,27.1,'151',340,900,400,680,180),(25.74,27.1,'159',740,900,400,680,0),(27.13,28.38,'151',540,880,560,800,0),(28.4,31.28,'159',540,880,560,800,180)]
-G=['019','037','041','143','089','147','069','083','159']
+G=['019','037','racik','143','089','147','069','083','159']
 S+=[(31.32+.06*i,T0,c,[210,540,870][i%3],[500,785,1070][i//3],290,245,[180,90,0][i%3]) for i,c in enumerate(G)]
 # papan nama / teks: mulai, selesai, atas, bawah
 N=[(.12,1.78,'Laper','pas lagi main?'),(1.86,3.86,'Tenang, ada','Totono'),(3.9,6.0,'kafe di','Om Billiard Jogja'),(7.5,9.05,'','Chicken Karaage BBQ'),(9.12,10.38,'','Katsu Curry Rice'),(10.46,12.26,'','Ramen Racik Totono'),
@@ -41,7 +41,7 @@ def latar(n):
     return im
 @lru_cache(None)
 def foto(c,w,h):
-    im=Image.open(f'{D}menu/c{c}.png').convert('RGBA'); s=min(w/im.width,h/im.height); im=im.resize((round(im.width*s),round(im.height*s)),Image.LANCZOS)
+    im=Image.open(f'{D}menu/{"ramen-racik" if c=="racik" else "c"+c}.png').convert('RGBA'); s=min(w/im.width,h/im.height); im=im.resize((round(im.width*s),round(im.height*s)),Image.LANCZOS)
     a=im.getchannel('A'); im=im.filter(ImageFilter.UnsharpMask(2,70,2)); im.putalpha(a)
     P=60; o=Image.new('RGBA',(im.width+2*P,im.height+2*P),(0,0,0,0)); m=Image.new('L',o.size); m.paste(a.point(lambda v:v*95//255),(P,P+24)); o.putalpha(m.filter(ImageFilter.GaussianBlur(18))); o.alpha_composite(im,(P,P)); return o
 @lru_cache(None)
