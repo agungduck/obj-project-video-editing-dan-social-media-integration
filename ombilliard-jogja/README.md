@@ -56,4 +56,4 @@ File videonya belum disimpan di repo ini karena menampilkan wajah orang dan repo
 
 ## Menu Totono
 
-- `buat_menu_totono.py`: video animasi menu kafe Totono (35 detik) dari foto makanan di PDF "Buku Menu", dengan dubbing, teks, dan musik. Mode `cek <hasil.png> <detik>...` membuat gambar contoh tanpa merender penuh.
+- `buat_menu_totono.py`: video animasi menu kafe Totono (38 detik) dari foto makanan di PDF "Buku Menu", dengan dubbing, teks, dan musik. Mode `cek <hasil.png> <detik>...` membuat gambar contoh tanpa merender penuh.

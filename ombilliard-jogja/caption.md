@@ -149,11 +149,11 @@ Kamu tim kopi hitam atau tim kopi susu? Tulis di komentar 👇
 
 Laper pas lagi main? Tenang, ada Totono, kafe di Om Billiard Jogja! 🍜🎱
 
-🍛 Chicken Nanban Don, Katsu Curry Rice, Spicy Ramen
-🥟 Fried Gyoza, Enoki Takiage, Onion Ring
+🍛 Chicken Karaage BBQ, Katsu Curry Rice, Ramen Racik Totono
+🍟 French Fries, Mix Snack, Tahu Cabe Garam
 🍮 Sweet Potato Crème Brûlée
-🍵 Matcha Latte, Sakura Latte, Taro Latte
-🍋 Yuzu Momo Cha, Lemon Tea
+🥤 Comet, Taro Latte, Osaka Palm Sugar, Vallate
+🍋 Yuzu Momo Cha, Ale (soda lemon)
 
 Kamu mau pesan yang mana dulu? Tulis di komentar 👇
 
