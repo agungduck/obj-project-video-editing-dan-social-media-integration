@@ -144,3 +144,20 @@ Kamu tim kopi hitam atau tim kopi susu? Tulis di komentar 👇
 📲 WA 0813-1312-0813
 
 #ombilliardjogja #ombilliard #ombill #billiardjogja
+
+# Caption "Menu Totono"
+
+Laper pas lagi main? Tenang, ada Totono, kafe di Om Billiard Jogja! 🍜🎱
+
+🍛 Chicken Nanban Don, Katsu Curry Rice, Spicy Ramen
+🥟 Fried Gyoza, Enoki Takiage, Onion Ring
+🍮 Sweet Potato Crème Brûlée
+🍵 Matcha Latte, Sakura Latte, Taro Latte
+🍋 Yuzu Momo Cha, Lemon Tea
+
+Kamu mau pesan yang mana dulu? Tulis di komentar 👇
+
+📍 Jl. Laksda Adisucipto No. 17, Demangan, Yogyakarta
+📲 WA 0813-1312-0813
+
+#ombilliardjogja #ombilliard #ombill #billiardjogja
