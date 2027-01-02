@@ -1,6 +1,6 @@
 # Skrip Video: Kenalan Sama Crew OBJ
 
-- **Durasi:** sekitar 75 detik
+- **Durasi:** sekitar 90 detik
 - **Format:** tegak 9:16, untuk Reels dan TikTok
 - **Gaya:** komedi dokumenter. Narator memperkenalkan kru dengan nada serius, tapi kelakuan krunya selalu berlawanan.
 - **Referensi:** Reel Aerostreet "Choose your fighters guys!"
@@ -12,6 +12,7 @@
 | Adisty | House Keeping | Disebut "paling kalem", padahal paling tegas soal kebersihan meja |
 | Davina | Kasir | Terlalu asyik ngobrol, narator gagal terus memperkenalkan |
 | Aditya | Kitchen | Semua dijawab "NAMPOL!" |
+| Khen | Racker | Menata bola seserius menjinakkan bom, lalu langsung buyar kena break |
 | Deva | Barista | Ada di semua bagian, sampai narator bingung tugasnya apa |
 | Narator | Suara saja | Suara perempuan, santai dan serius |
 | 2 pelanggan | Figuran | Boleh teman atau kru lain |
@@ -51,24 +52,35 @@
 | 43–47 | Pelanggan mencicipi, diam sebentar, lalu kepalanya terlempar ke belakang saking enaknya. | Tanpa dialog, musik berhenti sebentar. |
 | 47–49 | Aditya mengangguk pelan dan mengacungkan jempol. | **Aditya (berbisik):** "Nampol." |
 
-### Adegan 4: Deva (49–64 detik)
+### Adegan 4: Khen (49–64 detik)
 
 | Detik | Gambar | Dialog dan teks di layar |
 |---|---|---|
-| 49–51 | Deva menyeduh kopi, melirik kamera dengan keren. | **Narator:** "Kalau ini Deva." **Teks besar:** DEVA |
-| 51–55 | Potongan cepat: Deva menata bola, Deva mengelap meja, Deva mengantar makanan. | **Narator:** "Deva adalah… eh… Deva itu…" |
-| 55–57 | Deva sedang memasang kapur di ujung cue. | **Narator:** "Dev, kamu sebenarnya bagian apa, sih?" |
-| 57–60 | Deva berhenti, berpikir, lalu senyum polos. | **Deva:** "Barista, Kak. Kalau lagi sempat." |
-| 60–64 | Deva memberikan segelas kopi ke kamera. | **Narator:** "Ini Deva. Di mana ada yang butuh, di situ ada Deva." |
+| 49–51 | Khen menatap meja kosong dengan serius, lalu menurunkan kacamata hitam dari kepala ke mata. | **Narator:** "Yang ini Khen. Racker kami." **Teks besar:** KHEN |
+| 51–55 | Gerak lambat: Khen menata bola satu per satu, setegang orang menjinakkan bom. | **Narator (berbisik):** "Tolong jangan berisik. Khen lagi kerja." |
+| 55–57 | Khen berjongkok, mengintip susunan bola, menggeser satu bola sedikit sekali. | **Khen:** "Kurang satu mili." |
+| 57–59 | Bola tersusun rapi dari atas. Khen mundur pelan, terharu. | **Khen:** "Sempurna…" |
+| 59–61 | BRAK! Pelanggan langsung break, bola berhamburan. Musik berhenti. | Tanpa dialog. Wajah Khen kosong menatap kamera. |
+| 61–64 | Khen menarik napas, mengambil rak lagi. | **Narator:** "Khen selalu siap menata ulang. Sesabar itu." **Khen:** "…Lagi, Kak?" |
 
-### Penutup (64–75 detik)
+### Adegan 5: Deva (64–79 detik)
 
 | Detik | Gambar | Dialog dan teks di layar |
 |---|---|---|
-| 64–67 | Layar dibagi empat: semua kru dengan gaya khasnya. | **Narator:** "Mereka berempat, keluarga Om Billiard Jogja." |
-| 67–70 | Keempat kru berjalan bareng ke depan meja billiard, lalu berbaris melipat tangan. | **Narator:** "Yang siap nemenin kamu main." |
-| 70–73 | Semua berpose, tapi berantakan: Davina ngobrol lagi, Aditya teriak "NAMPOL!", Deva pergi mengantar pesanan. Adisty melihat gelas di meja. | **Adisty:** "ITU GELAS SIAPA LAGI?!" |
-| 73–75 | Logo Om Billiard Jogja. | **Teks:** Jl. Laksda Adisucipto No. 17, Demangan / WA 0813-1312-0813 |
+| 64–66 | Deva menyeduh kopi, melirik kamera dengan keren. | **Narator:** "Kalau ini Deva." **Teks besar:** DEVA |
+| 66–70 | Potongan cepat: Deva menata bola (Khen melotot di belakang), Deva mengelap meja, Deva mengantar makanan. | **Narator:** "Deva adalah… eh… Deva itu…" |
+| 70–72 | Deva sedang memasang kapur di ujung cue. | **Narator:** "Dev, kamu sebenarnya bagian apa, sih?" |
+| 72–75 | Deva berhenti, berpikir, lalu senyum polos. | **Deva:** "Barista, Kak. Kalau lagi sempat." |
+| 75–79 | Deva memberikan segelas kopi ke kamera. | **Narator:** "Ini Deva. Di mana ada yang butuh, di situ ada Deva." |
+
+### Penutup (79–90 detik)
+
+| Detik | Gambar | Dialog dan teks di layar |
+|---|---|---|
+| 79–82 | Layar dibagi lima: semua kru dengan gaya khasnya. | **Narator:** "Mereka berlima, keluarga Om Billiard Jogja." |
+| 82–85 | Kelima kru berjalan bareng ke depan meja billiard, lalu berbaris melipat tangan. | **Narator:** "Yang siap nemenin kamu main." |
+| 85–88 | Semua berpose, tapi berantakan: Davina ngobrol lagi, Aditya teriak "NAMPOL!", Khen menata bola lagi, Deva pergi mengantar pesanan. Adisty melihat gelas di meja. | **Adisty:** "ITU GELAS SIAPA LAGI?!" |
+| 88–90 | Logo Om Billiard Jogja. | **Teks:** Jl. Laksda Adisucipto No. 17, Demangan / WA 0813-1312-0813 |
 
 ## Catatan syuting
 
@@ -77,7 +89,8 @@
 - **Kamera:** setinggi dada, satu orang di tengah, latar agak buram. Ambil tiap adegan 2–3 kali.
 - **Suara:** rekam dialog kru langsung dengan mic jepit. Suara narator bisa ditambahkan saat edit.
 - **Musik:** ringan dan jenaka, berhenti mendadak setiap kru berteriak atau memotong narator.
-- **Properti:** gelas, kemoceng, dua piring camilan, alat kopi, kapur cue, rak bola.
+- **Properti:** gelas, kemoceng, dua piring camilan, alat kopi, kapur cue, rak bola, kacamata hitam Khen.
+- **Adegan break:** ambil dari sudut samping, jangan berdiri di jalur bola.
 - **Pelanggan figuran:** minta izin dulu sebelum direkam.
 
 ## Caption
@@ -86,7 +99,7 @@
 
 > Tim paling kalem se-Jogja. Katanya. 😌🎱
 >
-> Ada Adisty yang jaga meja tetap bersih, Davina yang siap nyambut kamu, Aditya yang masaknya selalu NAMPOL, dan Deva yang… bagian apa ya sebenarnya? 😂
+> Ada Adisty yang jaga meja tetap bersih, Davina yang siap nyambut kamu, Aditya yang masaknya selalu NAMPOL, Khen yang nata bola sampai hitungan mili, dan Deva yang… bagian apa ya sebenarnya? 😂
 >
 > Kamu tim siapa? Tulis di komentar, terus mampir dan kenalan langsung sama mereka 👇
 >
@@ -97,4 +110,4 @@
 
 **TikTok**
 
-> Pilih jagoanmu: Adisty, Davina, Aditya, atau Deva? 😂🎱 Jangan taruh gelas di meja ya, nanti ketemu Adisty 👀 #ombilliardjogja #ombilliard #ombill #billiardjogja
+> Pilih jagoanmu: Adisty, Davina, Aditya, Khen, atau Deva? 😂🎱 Jangan taruh gelas di meja ya, nanti ketemu Adisty 👀 #ombilliardjogja #ombilliard #ombill #billiardjogja
